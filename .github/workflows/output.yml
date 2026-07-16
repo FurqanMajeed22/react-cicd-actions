@@ -1,8 +1,14 @@
-name: outputjob
-on: push
+name: furqanflow
+on:
+    pull_request:
+        types:
+            - opened
+    workflow_dispatch:
+
 jobs:
-    firstjob:
+    furstjob:
         runs-on: ubuntu-latest
         steps:
-            - name: print object
-              run: echo "${{toJson(github)}}"
+            - name: ll
+              run: echo "${{ toJson(github)}}"
+
