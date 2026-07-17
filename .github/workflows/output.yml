@@ -13,6 +13,7 @@ jobs:
                 path: |
                     src/
     downloading:
+        needs: uploading
         runs-on: ubuntu-latest
         steps:
           - name: downloading
