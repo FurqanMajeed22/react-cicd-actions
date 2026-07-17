@@ -1,14 +1,14 @@
-name: furqanflow
-on:
-    pull_request:
-        types:
-            - opened
-    workflow_dispatch:
-
+name: uploading artifact
+on: push
 jobs:
-    furstjob:
+    uploading:
         runs-on: ubuntu-latest
         steps:
-            - name: ll
-              run: echo "${{ toJson(github)}}"
-
+            - name: checkout
+              uses: actions/checkout@v4
+            - name: upload
+              uses:  actions/upload-artifact@v4
+              with:
+                name: furqan-files
+                path: |
+                    src/
