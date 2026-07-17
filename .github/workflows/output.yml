@@ -12,3 +12,17 @@ jobs:
                 name: furqan-files
                 path: |
                     src/
+    downloading:
+        runs-on: ubuntu-latest
+        steps:
+          - name: downloading
+            uses: actions/download-artifact@v3
+            with:
+              name: furqan-files
+          - name: outputfiles
+            run: ls
+          - name: deployed
+            run: echo "Deployed"
+
+
+
